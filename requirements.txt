@@ -1,0 +1,7 @@
+Flask>=3.0.0
+openai>=1.0.0
+python-dotenv
+huggingface_hub 
+diffusers 
+transformers 
+torch
